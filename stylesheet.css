@@ -1,0 +1,208 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+.header {
+    display: flex;
+    gap: 50px;
+    margin-top: 10px;
+    height: 80px;
+    margin-left: 20px;
+   cursor: pointer;
+}
+
+.firstimage {
+    margin-left: 60px;
+    margin-right: 60px;
+}
+
+.secondimage {
+    margin-left: 60px;
+    margin-right: 60px;
+}
+
+.pharmacy {
+    display: flex;
+    gap: 20px;
+    margin-left: 65px;
+    margin-right: 60px;
+    cursor: pointer;
+}
+
+.paan-corner {
+    display: flex;
+    margin-left: 60px;
+    margin-right: 60px;
+}
+
+.paan-corner img {
+    height: 290px;
+    width: 140px;
+    overflow: auto;
+    overflow-y: hidden;
+
+}
+
+.masala-oil {
+    display: flex;
+    margin-left: 60px;
+    margin-right: 60px;
+}
+
+.masala-oil img {
+    height: 290px;
+    width: 140px;
+    overflow: auto;
+    overflow-y: hidden;
+
+}
+
+.Dairy {
+    display: flex;
+
+    margin-top: 20px;
+    gap: 40px;
+    overflow: auto;
+    overflow-y: hidden;
+    margin-left: 60px;
+    width: 90%;
+    cursor: pointer;
+
+   
+   
+}
+
+.dairy-photo {
+    width: 200px;
+    height: 280px;
+    background-color: white;
+    border-color: blueviolet;
+    border: 3px solid rgb(227, 220, 220);
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.Rolling{
+    display: flex;
+
+    margin-top: 20px;
+    gap: 40px;
+    overflow: auto;
+    overflow-y: hidden;
+    margin-left: 60px;
+    width: 90%;
+    cursor: pointer;
+
+}
+.rolling-photo{
+     width: 200px;
+    height: 280px;
+    background-color: white;
+    border-color: blueviolet;
+    border: 3px solid rgb(227, 220, 220);
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.Snacks{
+     display: flex;
+
+    margin-top: 20px;
+    gap: 40px;
+    overflow: auto;
+    overflow-y: hidden;
+    margin-left: 60px;
+    width: 90%;
+    cursor: pointer;
+
+}
+.Snacks-photo{
+        width: 200px;
+    height: 280px;
+    background-color: white;
+    border-color: blueviolet;
+    border:3px solid rgb(227, 220, 220);
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+.Cold{
+    display: flex;
+
+    margin-top: 20px;
+    gap: 40px;
+    overflow: auto;
+    overflow-y: hidden;
+    margin-left: 60px;
+    width: 90%;
+    cursor: pointer;
+
+}
+.Cold-photo{
+    width: 200px;
+    height: 280px;
+    background-color: white;
+    border-color: blueviolet;
+    border: 3px solid rgb(227, 220, 220);
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+
+
+.footer{
+    display: flex;
+    gap: 10%;
+    margin-top: 60px;
+    margin-left: 60px;
+    cursor: pointer;
+}
+.Footer-type{
+    display: flex;
+    margin-top: 20px;
+    gap: 90px;
+    cursor: pointer;
+}
+.Footer-type p{
+    line-height: 25px;
+    color: rgb(86, 85, 85);
+
+}
+.Footer-type2{
+    display: flex;
+    margin-top: 20px;
+    gap: 90px;
+    cursor: pointer;
+}
+.Footer-type2 p{
+    line-height: 25px;
+    color: rgb(86, 85, 85);
+}
+
+
+
+.Footer-type3{
+    display: flex; 
+    gap: 40px;
+     margin-left: 150px;
+     cursor: pointer;
+}
+.Footer-type3 div{
+    margin-top: 5px;
+
+}
+.Download-btn{
+    display: flex;
+    gap: 20px;
+    cursor: pointer;
+}
+.Footer-btn{
+    display: flex;
+    gap: 10px;
+    cursor: pointer;
+}
+.icon{
+    margin-left: 30px;
+    cursor: pointer;
+}
